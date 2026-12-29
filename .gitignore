@@ -1,5 +1,7 @@
 node_modules/
 .wrangler/
+.pi-smartread/
+.pi-smartread.tags.cache/
 .env
 dist/
 .tmp/
